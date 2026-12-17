@@ -1,0 +1,6 @@
+
+2026-12-13 07:20:28,899 DEBUG Checking the variable values
+2026-12-13 07:20:28,899 INFO Application started
+2026-12-13 07:20:28,899 WARNING Low Disk space
+2026-12-13 07:20:28,899 ERROR DB Connection Failed
+2026-12-13 07:20:28,899 CRITICAL Application Cannot Continue
